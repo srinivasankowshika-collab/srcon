@@ -1,0 +1,11 @@
+{
+  "title": "SR Construction | Built with intention",
+  "description": "SR Construction creates enduring homes and thoughtfully considered spaces, built with care from the ground up.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
