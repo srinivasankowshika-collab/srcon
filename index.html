@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="<!-- figma:lang -->">
+<head>
+  <!-- figma:head-start -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171816">
+  <title><!-- figma:title --></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/sr-construction.css">
+  <script type="module" src="./src/sr-construction.js"></script>
+  <!-- figma:head-end -->
+</head>
+<body id="top">
+  <!-- figma:body-start -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="SR Construction home">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">SR <span>CONSTRUCTION</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#about">Our story</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> Thoughtfully built. Made to last.</p>
+        <h1 id="hero-title">A better way<br>to <em>build.</em></h1>
+        <p class="hero-description">We shape considered spaces with honest craft, clear communication, and care in every detail.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#projects">Explore our work <span aria-hidden="true">↗</span></a>
+          <a class="text-link light-link" href="#about">Discover SR <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-caption"><span>SR / 01</span><span>Architecture for living well</span></div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to our story"><span></span></a>
+    </section>
+
+    <section class="intro section-pad" id="about" aria-labelledby="about-title">
+      <div class="section-label reveal"><span class="section-number">01</span><span>Who we are</span></div>
+      <div class="intro-copy reveal">
+        <p class="eyebrow">Built on trust. Guided by detail.</p>
+        <h2 id="about-title">We believe a great build begins with <em>listening.</em></h2>
+        <p class="body-copy">At SR Construction, we bring people, ideas, and skilled hands together to make spaces that feel right for the way you live. From the first conversation to the final finish, we keep the process considered, collaborative, and clear.</p>
+        <a class="text-link dark-link" href="#contact">Get to know us <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="intro-visual reveal">
+        <img src="./src/sr-images/living-room.jpg" alt="Warm, light-filled modern living room with natural materials" loading="lazy">
+        <div class="image-note"><span>01</span><span>Made for everyday living</span></div>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="services" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-label"><span class="section-number">02</span><span>What we do</span></div>
+          <h2 id="services-title">Considered work.<br><em>Lasting value.</em></h2>
+        </div>
+        <p class="heading-aside">One trusted team, from the first line on the plan to the last detail on site.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="service-index">01</span>
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M7 22.5 24 8l17 14.5M12 20v20h24V20M20 40V27h8v13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>New builds</h3>
+          <p>From a clear brief to a considered handover, we build homes shaped around the people who live in them.</p>
+          <a href="#contact" data-service="new-build" aria-label="Enquire about new builds">Enquire <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-index">02</span>
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M9 40V13h30v27M5 40h38M16 20h5m6 0h5M16 27h5m6 0h5M21 40V33h6v7M15 13V8h18v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Renovations</h3>
+          <p>Thoughtful updates that bring new life to existing spaces while respecting what makes them yours.</p>
+          <a href="#contact" data-service="renovation" aria-label="Enquire about renovations">Enquire <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-index">03</span>
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="m8 34 8-8 7 6 16-18M29 14h10v10M8 40h32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Extensions</h3>
+          <p>More room to grow, designed to feel at home with the character and rhythm of your existing space.</p>
+          <a href="#contact" data-service="extension" aria-label="Enquire about extensions">Enquire <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-index">04</span>
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 38 24 10l16 28H8Zm8-9h16M20 22h8m-7 16 3-9 3 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Project management</h3>
+          <p>Practical guidance, thoughtful coordination, and a steady point of contact throughout your build.</p>
+          <a href="#contact" data-service="project-management" aria-label="Enquire about project management">Enquire <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured" aria-label="Our approach">
+      <div class="featured-image" role="img" aria-label="Contemporary home with clean lines and a warm timber exterior"></div>
+      <div class="featured-panel reveal">
+        <p class="eyebrow">A more thoughtful process</p>
+        <h2>Good work is built on <em>good relationships.</em></h2>
+        <p>We keep you close to every important decision, explain what comes next, and take pride in the details others might miss.</p>
+        <a class="text-link light-link" href="#why-us">The SR difference <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="featured-number" aria-hidden="true">SR / 02</span>
+    </section>
+
+    <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-label"><span class="section-number">03</span><span>Selected work</span></div>
+          <h2 id="projects-title">Spaces with a story<br><em>to tell.</em></h2>
+        </div>
+        <p class="heading-aside">A glimpse of the craft, care, and character we bring to every project.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-large reveal">
+          <a href="#contact" class="project-link" data-service="new-build" aria-label="Discuss a project like the Stillwater Residence">
+            <div class="project-image-wrap">
+              <img src="./src/sr-images/stillwater.jpg" alt="Minimal modern home with generous glazing and a landscaped garden" loading="lazy">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-meta"><div><h3>Stillwater Residence</h3><p>New build · Private residence</p></div><span>01</span></div>
+          </a>
+        </article>
+        <article class="project-card project-small reveal">
+          <a href="#contact" class="project-link" data-service="renovation" aria-label="Discuss a project like the Courtyard House">
+            <div class="project-image-wrap">
+              <img src="./src/sr-images/courtyard.jpg" alt="Quiet contemporary interior framed by a private courtyard" loading="lazy">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-meta"><div><h3>Courtyard House</h3><p>Renovation · Private residence</p></div><span>02</span></div>
+          </a>
+        </article>
+        <article class="project-card project-small reveal">
+          <a href="#contact" class="project-link" data-service="extension" aria-label="Discuss a project like the Ridge Extension">
+            <div class="project-image-wrap">
+              <img src="./src/sr-images/ridge.jpg" alt="Bright, open-plan home interior with warm natural finishes" loading="lazy">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-meta"><div><h3>Ridge Extension</h3><p>Extension · Private residence</p></div><span>03</span></div>
+          </a>
+        </article>
+      </div>
+      <p class="portfolio-note">Project names and imagery are illustrative examples for this website preview.</p>
+    </section>
+
+    <section class="why-us section-pad" id="why-us" aria-labelledby="why-title">
+      <div class="why-intro reveal">
+        <div class="section-label"><span class="section-number">04</span><span>Why SR Construction</span></div>
+        <h2 id="why-title">The details make<br><em>the difference.</em></h2>
+        <p>We build with a clear head and a steady hand, so you can feel confident at every stage.</p>
+        <a class="text-link dark-link" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="reasons">
+        <article class="reason reveal"><span>01</span><div><h3>Clear from the start</h3><p>Upfront conversations about your priorities, the process, and what to expect next.</p></div></article>
+        <article class="reason reveal"><span>02</span><div><h3>Craft with care</h3><p>Careful work, considered materials, and attention that carries through to the finish.</p></div></article>
+        <article class="reason reveal"><span>03</span><div><h3>One team beside you</h3><p>A collaborative approach that keeps decisions connected and communication open.</p></div></article>
+        <article class="reason reveal"><span>04</span><div><h3>Built for real life</h3><p>Spaces designed around how you live today, with room for what comes next.</p></div></article>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="contact-intro reveal">
+        <div class="section-label"><span class="section-number">05</span><span>Let’s make a start</span></div>
+        <h2 id="contact-title">Have a project<br>in <em>mind?</em></h2>
+        <p>Tell us a little about what you’re planning and prepare a draft enquiry.</p>
+        <div class="contact-aside">
+          <span class="contact-rule"></span>
+          <p>Every good project starts with a conversation.</p>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contact-form" aria-describedby="form-preview-note" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="full-name">Your name <span aria-hidden="true">*</span></label>
+            <input id="full-name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="phone">Phone number <span class="optional">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your best contact number">
+          </div>
+          <div class="form-field">
+            <label for="project-type">What are you planning? <span aria-hidden="true">*</span></label>
+            <select id="project-type" name="project" required>
+              <option value="" selected disabled>Select a service</option>
+              <option value="new-build">New build</option>
+              <option value="renovation">Renovation</option>
+              <option value="extension">Extension</option>
+              <option value="project-management">Project management</option>
+              <option value="something-else">Something else</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="message">A little about your project <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="4" placeholder="Where are you in the process, and what would you like to create?" required></textarea>
+        </div>
+        <div class="form-footer">
+          <p id="form-preview-note">This preview checks your enquiry in your browser. Nothing is saved or sent.</p>
+          <button class="button button-dark" type="submit" disabled>Prepare enquiry <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <noscript><p class="form-note">This preview form needs JavaScript to show its confirmation. It does not send your details to SR Construction.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#top" aria-label="SR Construction, back to top">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">SR <span>CONSTRUCTION</span></span>
+      </a>
+      <p>Thoughtful spaces.<br>Built to stand the test of time.</p>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year">2026</span> SR Construction</span>
+      <span>Built with intention.</span>
+      <a href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+  <!-- figma:body-end -->
+</body>
+</html>
